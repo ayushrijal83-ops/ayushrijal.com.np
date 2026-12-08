@@ -1,21 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T07:44:43.071Z",
+  "generatedAt": "2026-12-08T01:46:29.591Z",
   "login": "ayushrijal83-ops",
   "repos": [
-    {
-      "name": "ayushrijal.com.np",
-      "description": null,
-      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T20:18:19Z",
-      "createdAt": "2026-08-08T05:53:15Z",
-      "topics": [],
-      "archived": false,
-      "fork": false
-    },
     {
       "name": "ayushrijal83-ops",
       "description": null,
@@ -23,8 +10,21 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-06T14:44:49Z",
+      "pushedAt": "2026-12-07T13:16:02Z",
       "createdAt": "2026-12-06T14:39:41Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ayushrijal.com.np",
+      "description": null,
+      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-07T07:44:52Z",
+      "createdAt": "2026-08-08T05:53:15Z",
       "topics": [],
       "archived": false,
       "fork": false
