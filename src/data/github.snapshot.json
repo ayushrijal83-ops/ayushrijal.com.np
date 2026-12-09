@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T18:03:13.056Z",
+  "generatedAt": "2026-12-09T10:58:30.082Z",
   "login": "ayushrijal83-ops",
   "repos": [
+    {
+      "name": "ayushrijal.com.np",
+      "description": null,
+      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T18:03:23Z",
+      "createdAt": "2026-08-08T05:53:15Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
     {
       "name": "QuickJunction",
       "description": "complete hotel management software",
@@ -25,19 +38,6 @@
       "forks": 0,
       "pushedAt": "2026-12-08T14:20:11Z",
       "createdAt": "2026-12-06T14:39:41Z",
-      "topics": [],
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ayushrijal.com.np",
-      "description": null,
-      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-08T01:46:45Z",
-      "createdAt": "2026-08-08T05:53:15Z",
       "topics": [],
       "archived": false,
       "fork": false
