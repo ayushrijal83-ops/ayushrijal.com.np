@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:49:19.505Z",
+  "generatedAt": "2026-12-19T04:52:14.322Z",
   "login": "ayushrijal83-ops",
   "repos": [
+    {
+      "name": "ayushrijal.com.np",
+      "description": null,
+      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-18T21:49:31Z",
+      "createdAt": "2026-08-08T05:53:15Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
     {
       "name": "aiML-rust",
       "description": "all about my ai ml journey with rust(something new)",
@@ -12,19 +25,6 @@
       "forks": 0,
       "pushedAt": "2026-12-18T15:17:45Z",
       "createdAt": "2026-11-21T11:58:25Z",
-      "topics": [],
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ayushrijal.com.np",
-      "description": null,
-      "url": "https://github.com/ayushrijal83-ops/ayushrijal.com.np",
-      "language": "CSS",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-18T12:26:52Z",
-      "createdAt": "2026-08-08T05:53:15Z",
       "topics": [],
       "archived": false,
       "fork": false
