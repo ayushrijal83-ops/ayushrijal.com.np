@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T22:55:01.278Z",
+  "generatedAt": "2026-12-23T05:45:28.927Z",
   "login": "ayushrijal83-ops",
   "repos": [
     {
@@ -10,7 +10,7 @@
       "language": "CSS",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-22T13:50:02Z",
+      "pushedAt": "2026-12-22T22:55:17Z",
       "createdAt": "2026-08-08T05:53:15Z",
       "topics": [],
       "archived": false,
@@ -38,19 +38,6 @@
       "forks": 0,
       "pushedAt": "2026-12-19T11:07:12Z",
       "createdAt": "2026-08-20T16:12:09Z",
-      "topics": [],
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "aiML-rust",
-      "description": "all about my ai ml journey with rust(something new)",
-      "url": "https://github.com/ayushrijal83-ops/aiML-rust",
-      "language": "Makefile",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-18T15:17:45Z",
-      "createdAt": "2026-11-21T11:58:25Z",
       "topics": [],
       "archived": false,
       "fork": false
