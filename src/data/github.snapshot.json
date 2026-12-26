@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T12:48:08.885Z",
+  "generatedAt": "2026-12-26T21:38:11.473Z",
   "login": "ayushrijal83-ops",
   "repos": [
     {
-      "name": "ayushrijal83-ops",
-      "description": null,
-      "url": "https://github.com/ayushrijal83-ops/ayushrijal83-ops",
-      "language": "Python",
+      "name": "lernora-privacy",
+      "description": "Privacy policy of the Lernora app",
+      "url": "https://github.com/ayushrijal83-ops/lernora-privacy",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-26T09:52:30Z",
-      "createdAt": "2026-12-06T14:39:41Z",
+      "pushedAt": "2026-12-26T15:01:58Z",
+      "createdAt": "2026-12-26T15:01:51Z",
       "topics": [],
       "archived": false,
       "fork": false
@@ -23,8 +23,21 @@
       "language": "CSS",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-26T05:34:51Z",
+      "pushedAt": "2026-12-26T12:48:23Z",
       "createdAt": "2026-08-08T05:53:15Z",
+      "topics": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ayushrijal83-ops",
+      "description": null,
+      "url": "https://github.com/ayushrijal83-ops/ayushrijal83-ops",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-26T09:52:30Z",
+      "createdAt": "2026-12-06T14:39:41Z",
       "topics": [],
       "archived": false,
       "fork": false
